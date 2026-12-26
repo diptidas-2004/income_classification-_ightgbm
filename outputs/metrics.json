@@ -1,0 +1,41 @@
+{
+  "dataset_shape": [
+    5000,
+    14
+  ],
+  "positive_class_rate": 0.2804,
+  "best_params": {
+    "subsample": 0.9,
+    "num_leaves": 15,
+    "n_estimators": 350,
+    "min_child_samples": 40,
+    "max_depth": 7,
+    "learning_rate": 0.03,
+    "colsample_bytree": 1.0
+  },
+  "best_iteration_early_stopping": 220,
+  "cv_best_roc_auc": 0.8715,
+  "logistic_regression_baseline": {
+    "accuracy": 0.8,
+    "precision": 0.702,
+    "recall": 0.4964,
+    "f1": 0.5816,
+    "roc_auc": 0.8434,
+    "pr_auc": 0.6894
+  },
+  "lightgbm_test_metrics": {
+    "accuracy": 0.841,
+    "precision": 0.7553,
+    "recall": 0.6393,
+    "f1": 0.6925,
+    "roc_auc": 0.9012,
+    "pr_auc": 0.7797
+  },
+  "top_5_features": [
+    "education_num",
+    "age",
+    "hours_per_week",
+    "capital_gain",
+    "occupation"
+  ]
+}

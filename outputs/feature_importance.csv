@@ -1,0 +1,14 @@
+feature,split_importance,gain_importance
+education_num,356,9086.96
+age,1004,7548.42
+hours_per_week,657,4949.13
+capital_gain,286,4917.42
+occupation,281,2999.47
+marital_status,156,1582.66
+capital_loss,86,434.47
+workclass,108,329.4
+sex,46,140.24
+relationship,35,131.81
+education,38,98.04
+race,16,33.65
+native_country,11,18.05
